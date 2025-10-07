@@ -1,0 +1,21 @@
+🔥 Interview Questions (based on this project)
+
+What type of ANN is used for regression?
+
+Why do we use ‘relu’ activation in hidden layers and no activation in output?
+
+Why is StandardScaler applied before training?
+
+What is the role of Adam optimizer?
+
+How do you evaluate regression models (MSE, MAE)?
+
+Difference between model.fit(), model.evaluate(), and model.predict()?
+
+How does Streamlit simplify model deployment?
+
+What happens during backpropagation in this ANN?
+
+Why do we use validation_data in training?
+
+How can we reduce overfitting in ANN models?
